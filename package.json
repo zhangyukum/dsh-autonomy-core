@@ -1,0 +1,53 @@
+{
+  "name": "dsh-autonomy-core",
+  "version": "1.0.0",
+  "description": "Autonomy core for intelligent, automated operation of quantitative trading programs on DeepSeek Harness (DSH): bring your own stable data source, define scheduled tasks with product-level verification, automatic fallback self-healing, retries, escalation and heartbeat/ledger. 量化交易程序智能化自动化运行的自治核心：数据源接口 + 任务调度 + 产物级验收 + 失败自愈，让自动化任务无人值守稳定闭环。",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js", "./runner": "./runner.mjs" },
+  "bin": { "dsh-autonomy-runner": "./runner.mjs" },
+  "files": [
+    "index.js",
+    "runner.mjs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "screenshots.json",
+    "assets"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "autonomy",
+    "scheduler",
+    "runner",
+    "verification",
+    "self-healing",
+    "data-source",
+    "自动化",
+    "自治",
+    "产物级验收",
+    "失败自愈"
+  ],
+  "license": "MIT",
+  "author": "煜坤仁兄",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhangyukum/dsh-autonomy-core"
+  },
+  "homepage": "https://github.com/zhangyukum/dsh-autonomy-core#readme",
+  "bugs": {
+    "url": "https://github.com/zhangyukum/dsh-autonomy-core/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0",
+    "node": ">=18"
+  }
+}

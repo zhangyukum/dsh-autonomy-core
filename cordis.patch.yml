@@ -1,0 +1,6 @@
+- insert:
+    - id: autonomy-core
+      name: 'dsh-autonomy-core'
+      config:
+        dataDir: ''
+        dispatchEnabled: false
