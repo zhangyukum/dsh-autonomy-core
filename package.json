@@ -1,11 +1,16 @@
 {
   "name": "dsh-autonomy-core",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Autonomy core for intelligent, automated operation of quantitative trading programs on DeepSeek Harness (DSH): bring your own stable data source, define scheduled tasks with product-level verification, automatic fallback self-healing, retries, escalation and heartbeat/ledger. 量化交易程序智能化自动化运行的自治核心：数据源接口 + 任务调度 + 产物级验收 + 失败自愈，让自动化任务无人值守稳定闭环。",
   "type": "module",
   "main": "index.js",
-  "exports": { ".": "./index.js", "./runner": "./runner.mjs" },
-  "bin": { "dsh-autonomy-runner": "./runner.mjs" },
+  "exports": {
+    ".": "./index.js",
+    "./runner": "./runner.mjs"
+  },
+  "bin": {
+    "dsh-autonomy-runner": "./runner.mjs"
+  },
   "files": [
     "index.js",
     "runner.mjs",
